@@ -16,7 +16,7 @@
     "@sanity/orderable-document-list": "1.5.1",
     "@sanity/vision": "4.22.1",
     "@tailwindcss/typography": "0.5.20",
-    "@types/node": "24.19.4",
+    "@types/node": "26.6.12",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "autoprefixer": "10.7.1",
